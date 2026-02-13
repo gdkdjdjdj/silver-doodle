@@ -1,0 +1,68 @@
+Valentine.html
+<html>
+<head>
+    <title>Will You Be My Valentine?</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            color: white;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        button {
+            padding: 15px 25px;
+            font-size: 18px;
+            margin: 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        #yes:hover {
+            background-color: #ff1e4d;
+        }
+
+        #no {
+            background-color: #444;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Will You Be My Valentine? 💖</h1>
+    <p>I promise snacks, vibes, and good energy 😌</p>
+
+    <button id="yes" onclick="yesClicked()">Yes 💕</button>
+    <button id="no" onmouseover="moveButton()">No 😭</button>
+
+    <script>
+        function yesClicked() {
+            document.body.innerHTML = "<h1>YAYYY 🥰💘</h1><p>Best decision ever 😌</p>";
+        }
+
+        function moveButton() {
+            const button = document.getElementById("no");
+            const x = Math.random() * window.innerWidth;
+            const y = Math.random() * window.innerHeight;
+            button.style.left = x + "px";
+            button.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
